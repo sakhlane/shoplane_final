@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop Lane Project</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="responsive.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <!-- header section -->
+    <header>
+      <!-- nav  bar section -->
+      <nav class="navBar">
+        <div class="left-section">
+          <div id="logo">
+            <a href="./index.html">shop<span>lane</span></a>
+          </div>
+
+          <a href="#clothing-heading" >Clothing </a>
+          <a href="#accessories-heading" >Accessories</a>
+        </div>
+        <div class="search-bar">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input
+            type="text"
+            name="search-bar"
+            id="search-bar"
+            placeholder="search for Clothing and Accessories"
+          />
+        </div>
+
+        <div id="right-menu">
+                <div id="cart-wrapper">
+                    <p id="cart-count"></p>
+                    <a href="/checkoutPage.html"><i class="fas fa-shopping-cart" aria-hidden="true"></i></a>
+                </div>
+                <img src="/Assets/images/avatar.jpg">
+            </div>
+      </nav>
+    </header>
+    <!-- Hamberger for responsive navbar -->
+    <div class="hamberger" id="hamberger">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+
+    <!-- carousal section  -->
+        <div class="carousel-container">
+  <img id="carouselImage" src="" alt="Carousel Image" />
+  <div class="controls">
+    <button onclick="prevImage()">❮ Prev</button>
+    <button onclick="nextImage()">Next ❯</button>
+  </div>
+</div>
+<!-- main section -->
+<main>
+        <h2 id="clothing-heading" >Clothing for Men and Women </h2>
+        <div id="clothing-container"></div>
+        <h2 id="accessories-heading">Accessories for Men and Women</h2>
+        <div id="accessories-container"></div>
+     </main>
+     <!-- footer section -->
+       <footer>
+     <div class="footer-content">
+       <section>
+            <p class="footer-heading">online store
+            <a href="/" class="footer-link">men clothing</a>
+            <a href="/" class="footer-link">women clothing</a>
+            <a href="/" class="footer-link">men accessories</a>
+            <a href="/" class="footer-link">women accessories</a>
+            </p>
+       </section>
+       <section>
+        <p class="footer-heading">helpful links
+        <a href="/" class="footer-link">home</a>
+        <a href="/" class="footer-link">about</a>
+        <a href="/" class="footer-link">contact</a>
+        </p>
+       </section>
+       <section>
+          <p class="footer-heading">partners
+          <a href="/" class="footer-link">zara</a>
+          <a href="/" class="footer-link">pantaloons</a>
+          <a href="/" class="footer-link">levis</a>
+          <a href="/" class="footer-link">ucb</a>
+          <a href="/" class="footer-link">+ many more</a>
+          </p>
+       </section>
+       <section>
+         <p class="footer-heading">address
+         <a href="/" class="footer-link">Building 101</a>
+         <a href="/" class="footer-link">central avenue</a>
+         <a href="/" class="footer-link">LA - 902722</a>
+         <a href="/" class="footer-link">Unaited state</a>
+        </p>
+       </section>
+       </div>
+    </footer>
+  </body>
+</html>
